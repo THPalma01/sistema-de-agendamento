@@ -17,8 +17,7 @@ def post_agendamento():
         dados["telefone"],
         dados["servico"],
         dados["data"],
-        dados["hora"]
-    )
+        dados["hora"])
     return {"status": "ok"}
 
 if __name__ == "__main__":

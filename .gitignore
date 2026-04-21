@@ -1,0 +1,11 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SQLite / banco local
+*.db
+*.sqlite
+*.sqlite3
